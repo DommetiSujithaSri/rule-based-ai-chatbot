@@ -1,2 +1,1 @@
-# rule-based-ai-chatbot
-AI-Chatbot-Project-1 RuleBased-Chatbot-Python Basic-AI-Chatbot DecodeLabs-Project1-Chatbot
+Developed a Rule-Based AI Chatbot using Python to simulate conversational interactions through predefined rules, showcasing core AI concepts and Python programming fundamentals.
